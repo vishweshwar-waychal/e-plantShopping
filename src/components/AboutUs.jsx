@@ -1,23 +1,25 @@
 function AboutUs() {
   return (
-    <section className="about-section">
+    <div className="about-us-container">
       <h2>About Paradise Nursery</h2>
 
       <p>
-        Paradise Nursery is a plant nursery dedicated to bringing beautiful
-        and healthy houseplants into homes and offices.
+        Paradise Nursery is a plant company dedicated to bringing
+        beautiful and healthy houseplants into homes and offices.
       </p>
 
       <p>
-        We offer a wide selection of indoor plants that are easy to care for
-        and suitable for plant lovers of all experience levels.
+        Our mission is to make it easy for everyone to discover and
+        purchase plants that improve their living spaces.
       </p>
 
+      <h3>Our Services</h3>
+
       <p>
-        Our goal is to make it simple for customers to discover, choose, and
-        purchase plants that make their living spaces greener and healthier.
+        We provide a wide variety of indoor plants, plant care guidance,
+        and convenient online shopping for plant lovers.
       </p>
-    </section>
+    </div>
   );
 }
 

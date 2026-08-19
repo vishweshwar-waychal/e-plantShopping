@@ -2,16 +2,17 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import { Provider } from "react-redux";
 import { BrowserRouter } from "react-router-dom";
+import { configureStore } from "@reduxjs/toolkit";
 
 import App from "./App";
 import cartReducer from "./redux/CartSlice";
 
-import { configureStore } from "@reduxjs/toolkit";
+import "./App.css";
 
 const store = configureStore({
   reducer: {
-    cart: cartReducer
-  }
+    cart: cartReducer,
+  },
 });
 
 ReactDOM.createRoot(document.getElementById("root")).render(

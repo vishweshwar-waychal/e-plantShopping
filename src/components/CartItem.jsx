@@ -1,11 +1,13 @@
 import { useDispatch, useSelector } from "react-redux";
+import { useNavigate } from "react-router-dom";
+
 import {
-  increaseQuantity,
-  decreaseQuantity,
-  removeFromCart
+  updateQuantity,
+  removeItem,
 } from "../redux/CartSlice";
 
 function CartItem() {
+  const navigate = useNavigate();
   const dispatch = useDispatch();
 
   const cartItems = useSelector(state => state.cart.items);
@@ -18,6 +20,10 @@ function CartItem() {
   const handleCheckout = () => {
     alert("Coming Soon!");
   };
+
+  const handleContinueShopping = () => {
+  window.location.href = "/";
+};
 
   return (
     <div className="cart-page">
@@ -39,9 +45,12 @@ function CartItem() {
           <h2>Your cart is empty.</h2>
 
           <a href="/plants">
-            <button className="continue-button">
-              Continue Shopping
-            </button>
+            <button
+  className="continue-button"
+  onClick={() => navigate("/plants")}
+>
+  Continue Shopping
+</button>
           </a>
         </div>
       ) : (

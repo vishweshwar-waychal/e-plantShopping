@@ -1,4 +1,4 @@
-# Paradise Nursery
+# e-plantShopping
 
 Paradise Nursery is an online houseplant shopping application built with React and Redux.
 
